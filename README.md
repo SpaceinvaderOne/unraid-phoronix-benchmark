@@ -8,6 +8,19 @@ scripts and local suites, and then idles until a benchmark is started.
 The currently pinned `phoronix/pts` base image is amd64-focused. Other
 architectures are not validated by this project at present.
 
+## Upstream project
+
+This project extends the official `phoronix/pts` Docker image with persistent
+Unraid paths, non-interactive runners, local Nginx and fio suites, dependency
+coverage, exports, and summary generation.
+
+- Phoronix Test Suite: <https://www.phoronix-test-suite.com/>
+- Upstream source: <https://github.com/phoronix-test-suite/phoronix-test-suite>
+- Official Docker image: <https://hub.docker.com/r/phoronix/pts>
+
+The exact upstream image used for this release is pinned by digest in the
+Dockerfile.
+
 ## Installation
 
 Project source and support:
@@ -92,7 +105,7 @@ install may download several GB of source media. These files are stored under
 mapping is preserved.
 
 Redis is not in the default profile. The PTS Redis lifecycle did not produce a
-reliable measurement in the X15 validation and should be treated as a future
+reliable measurement during project validation and should be treated as a future
 external-service test. Raw block-device fio is also intentionally excluded.
 No HDD array tests are run by default.
 
