@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>Unraid-Phoronix-Benchmark</Name>
+  <Repository>spaceinvaderone/unraid-phoronix-benchmark:latest</Repository>
+  <Registry>https://hub.docker.com/r/spaceinvaderone/unraid-phoronix-benchmark</Registry>
+  <Network>bridge</Network>
+  <Shell>bash</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/SpaceinvaderOne/unraid-phoronix-benchmark/issues</Support>
+  <Project>https://github.com/SpaceinvaderOne/unraid-phoronix-benchmark</Project>
+  <Overview>Persistent, non-privileged Phoronix Test Suite environment for Unraid and homelab benchmarking.</Overview>
+  <Category>Tools:System</Category>
+  <WebUI></WebUI>
+  <ExtraParams></ExtraParams>
+  <PostArgs></PostArgs>
+  <CPUset></CPUset>
+  <Config Name="Benchmark data" Target="/benchmark" Default="/mnt/cache/unraid-phoronix-benchmark" Mode="rw" Description="Use a direct pool path such as /mnt/cache/... or /mnt/&lt;pool-name&gt;/... . Do not use /mnt/user for storage benchmarks because it goes through Unraid shfs." Type="Path" Display="always" Required="true" Mask="false">/mnt/cache/unraid-phoronix-benchmark</Config>
+  <Config Name="PTS var lib fallback" Target="/var/lib/phoronix-test-suite" Default="/mnt/cache/unraid-phoronix-benchmark/pts-var-lib" Mode="rw" Description="Advanced persistent fallback for PTS state. Keep under the direct benchmark path." Type="Path" Display="advanced" Required="false" Mask="false">/mnt/cache/unraid-phoronix-benchmark/pts-var-lib</Config>
+  <Config Name="PTS var cache fallback" Target="/var/cache/phoronix-test-suite" Default="/mnt/cache/unraid-phoronix-benchmark/pts-var-cache" Mode="rw" Description="Advanced persistent fallback for PTS cache. Keep under the direct benchmark path." Type="Path" Display="advanced" Required="false" Mask="false">/mnt/cache/unraid-phoronix-benchmark/pts-var-cache</Config>
+</Container>

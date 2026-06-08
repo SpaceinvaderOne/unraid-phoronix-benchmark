@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<PhoronixTestSuite>
+  <SuiteInformation>
+    <Title>Safe Fio Sync Filesystem Path</Title>
+    <Version>1.0.0</Version>
+    <TestType>Disk</TestType>
+    <Description>Runs pts/fio against /benchmark/work with sync I/O to avoid Docker io_uring permission failures.</Description>
+    <Maintainer>Unraid Phoronix Benchmark</Maintainer>
+  </SuiteInformation>
+  <Execute>
+    <Test>pts/fio</Test>
+    <Arguments>randread sync 0 4k unused 1 /benchmark/work</Arguments>
+    <Description>Random Read, Sync, Buffered I/O, 4KB, 1 Job, /benchmark/work</Description>
+    <OverrideTestOptions></OverrideTestOptions>
+  </Execute>
+</PhoronixTestSuite>

@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<PhoronixTestSuite>
+  <SuiteInformation>
+    <Title>Nginx 100 Connections</Title>
+    <Version>1.0.0</Version>
+    <TestType>System</TestType>
+    <Description>Runs pts/nginx with 100 connections, safely above common homelab CPU thread counts.</Description>
+    <Maintainer>Unraid Phoronix Benchmark</Maintainer>
+  </SuiteInformation>
+  <Execute>
+    <Test>pts/nginx</Test>
+    <Arguments>-d 90s -c 100 https://127.0.0.1:8089/test.html</Arguments>
+    <Description>Connections: 100</Description>
+    <OverrideTestOptions></OverrideTestOptions>
+  </Execute>
+</PhoronixTestSuite>
